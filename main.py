@@ -32,6 +32,7 @@ def main():
         if choice == '1':
             neb_result.display_neb_result()
         elif choice == '2':
+            input(Fore.YELLOW + "Make sure you have the symbole.csv file in the same directory with the correct format." + Style.RESET_ALL) 
             see_result.display_see_result()
         elif choice == '3':
             print(Fore.GREEN + "Exiting the program. Goodbye!" + Style.RESET_ALL)
