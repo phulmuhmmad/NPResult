@@ -16,6 +16,10 @@ def banner():
     """ + Style.RESET_ALL)
     print(Fore.GREEN + "Welcome to the Result Display Program!" + Style.RESET_ALL)
     print(Fore.YELLOW + "This program helps you view NEB and SEE results." + Style.RESET_ALL)
+    print(Fore.BLUE + "Developed by: Your Name" + Style.RESET_ALL)
+    print(Fore.BLUE + "Facebook: https://facebook.com/yourprofile" + Style.RESET_ALL)
+    print(Fore.BLUE + "Website: https://yourwebsite.com" + Style.RESET_ALL)
+    print(Fore.BLUE + "GitHub: https://github.com/yourusername" + Style.RESET_ALL)
     print()
 def main():
     banner()
